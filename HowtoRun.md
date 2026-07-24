@@ -1,0 +1,1 @@
+cd "/Users/nikunjgoydani/Desktop/biomech final" && npm run dev
